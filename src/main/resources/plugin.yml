@@ -1,0 +1,10 @@
+name: WorldGuardCanvasBridge
+version: '${version}'
+description: Feeds CanvasMC's async teleport events into WorldGuard's session manager, so region entry/exit is enforced on teleports.
+
+main: mitality.worldGuardCanvasBridge.WorldGuardCanvasBridge
+api-version: '26.1.2'
+load: POSTWORLD
+folia-supported: true
+
+depend: [ WorldGuard ]
