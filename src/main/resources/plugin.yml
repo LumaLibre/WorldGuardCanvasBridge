@@ -5,6 +5,6 @@ description: Feeds CanvasMC's async teleport events into WorldGuard's session ma
 main: mitality.worldGuardCanvasBridge.WorldGuardCanvasBridge
 api-version: '26.1.2'
 load: POSTWORLD
-folia-supported: true
+canvas-supported: true
 
 depend: [ WorldGuard ]
