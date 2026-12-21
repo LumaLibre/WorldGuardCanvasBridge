@@ -49,7 +49,7 @@ public final class CanvasTeleportListener implements Listener {
             return;
         }
 
-        if (event.getType() != TeleportType.SAME_REGION || !Bukkit.isOwnedByCurrentRegion(player)) {
+        if (!isSameRegion(event.getFrom(), to) || !Bukkit.isOwnedByCurrentRegion(player)) {
             return;
         }
 
@@ -64,7 +64,7 @@ public final class CanvasTeleportListener implements Listener {
             return;
         }
 
-        if (event.getType() == TeleportType.SAME_REGION || !teleportChecksEnabled(player)) {
+        if (isSameRegion(event.getFrom(), event.getTo()) || !teleportChecksEnabled(player)) {
             return;
         }
 
@@ -134,5 +134,10 @@ public final class CanvasTeleportListener implements Listener {
 
         WorldConfiguration worldConfig = config.get(BukkitAdapter.adapt(player.getWorld()));
         return worldConfig.useRegions;
+    }
+
+    private boolean isSameRegion(Location from, Location to) {
+        if (!from.getWorld().equals(to.getWorld())) return false;
+        return Bukkit.isOwnedByCurrentRegion(from) && Bukkit.isOwnedByCurrentRegion(to);
     }
 }

@@ -11,7 +11,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.canvasmc.canvas:canvas-api:26.1.2.build.876-stable")
+    compileOnly("io.canvasmc.canvas:canvas-api:26.4.1.build.+")
     compileOnly("com.sk89q.worldguard:worldguard-bukkit:7.0.17")
     compileOnly("com.sk89q.worldedit:worldedit-bukkit:7.3.18")
 }
