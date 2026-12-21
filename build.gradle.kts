@@ -14,6 +14,18 @@ dependencies {
     compileOnly("io.canvasmc.canvas:canvas-api:26.4.1.build.+")
     compileOnly("com.sk89q.worldguard:worldguard-bukkit:7.0.17")
     compileOnly("com.sk89q.worldedit:worldedit-bukkit:7.3.18")
+
+    constraints {
+        compileOnly("com.google.guava:guava") {
+            version { strictly("33.8.0-jre") }
+        }
+        compileOnly("com.google.code.gson:gson") {
+            version { strictly("2.15.0") }
+        }
+        compileOnly("it.unimi.dsi:fastutil") {
+            version { strictly("8.5.19") }
+        }
+    }
 }
 
 java {
